@@ -1,0 +1,28 @@
+name: Bug report
+description: Something in Narwhal doesn't work the way it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        In Narwhal, Help > Report a Problem gathers the version and the full diagnostics for you.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what Narwhal did instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Help > Copy Version Info copies the line with the Narwhal, macOS and sbx versions.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Help > Copy Diagnostics puts them on your clipboard. Narwhal redacts them, but read them before you post.
+      render: text
