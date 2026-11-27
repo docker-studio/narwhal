@@ -35,7 +35,7 @@ replace the app in Applications.
 ## Docs and feedback
 
 The docs are at [dockerstud.io/narwhal](https://dockerstud.io/narwhal/). Tell us what works and what doesn't on
-[Discord](https://discord.gg/9ax8bRUDd), or [open an issue](https://github.com/docker-studio/narwhal/issues). In the
+[Discord](https://discord.gg/DmjQp39TUK), or [open an issue](https://github.com/docker-studio/narwhal/issues). In the
 app, Help > Report a Problem collects the version and diagnostics an issue needs.
 
 Report security problems privately to [security@docker.com](mailto:security@docker.com), not in an issue. See
