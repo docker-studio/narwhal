@@ -1,4 +1,4 @@
-![Narwhal: a Mac app where coding agents do work for you, each in its own Docker Sandbox](.github/banner.png)
+![Project Narwhal: a Mac app where coding agents do work for you, each in its own Docker Sandbox](.github/banner.png)
 
 Narwhal is a Mac app where coding agents such as Claude Code and Codex do work for you. Each agent runs in a sandbox of
 its own, closed off from the rest of your Mac, and its work comes back to one window: you chat with it, answer what it
