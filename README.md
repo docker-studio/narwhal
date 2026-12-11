@@ -41,6 +41,12 @@ app, Help > Report a Problem collects the version and diagnostics an issue needs
 Report security problems privately to [security@docker.com](mailto:security@docker.com), not in an issue. See
 [SECURITY.md](SECURITY.md).
 
+## Status
+
+Narwhal is an experiment from Docker Studio and isn't an official Docker product. It comes with no SLA, no support
+commitment and no roadmap, and Docker's SOC 2 and ISO certifications don't cover it. Features can change or go away
+between releases, and the project can stop at any time.
+
 ## License
 
 Proprietary, © Docker Inc. See [LICENSE](LICENSE). Narwhal includes open-source software under its own licences, listed
